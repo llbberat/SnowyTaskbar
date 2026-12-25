@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.idea/
+build/
+dist/
+Output/
+*.spec
+*.log
+kurulum.iss
+logo.ico
