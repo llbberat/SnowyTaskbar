@@ -1,33 +1,26 @@
-# Kar Yağsın
+# SnowyTaskbar
 
-Windows görev çubuğunun üstüne kar, kardan adamlar ve yılbaşı havası getiren küçük bir masaüstü uygulaması.
+Windows görev çubuğu üzerinde çalışan, kar yağışı, kar birikimi, etkileşimli kardan adamlar ve yılbaşı ağacı animasyonları sunan **Python + PySide6** masaüstü uygulaması.
 
-## Önemli: Widgets'ı kapatın
+![SnowyTaskbar görev çubuğu görünümü](assets/snowtask.png)
 
-Sol köşedeki ren geyiği hava durumu yazısının yerinde durur. Düzgün görünmesi için:
+## Özellikler
 
-**Görev çubuğuna sağ tıklayın → Görev çubuğu ayarları → Pencere Öğeleri (Widgets): Kapalı**
+- Görev çubuğu üzerinde dinamik kar yağışı ve biriken kar katmanı
+- Farklı renklere sahip kardan adam figürleri ve yılbaşı temalı sahne öğeleri
+- Windows kurulum paketi (`SnowyTaskbar_Setup.exe`) ile dağıtım desteği
 
-## Neler yapabilirsiniz?
+## Kurulum
 
-- **Kartopu yapma:** Yerdeki karın üzerinde sol tuşu basılı tutup sürükleyin.
-- **Kardan adam yapma:** İki kartopunu yan yana bırakın. Üçüncü top onu büyütür ve kırmızı atkı takar, dördüncüde yıkılır.
-- **Kartopu savaşı:** Kardan adama sağ tıklayın. En az iki kardan adam gerekir.
-- **Taşıma:** Kardan adamları ve kartoplarını sürükleyebilirsiniz.
-- **Çarpışma:** Kardan adamlar dolaşır; bir şeye çarpınca başları döner ve geri dönerler.
-- **Noel Baba:** Üstüne tıklayınca ağaca hediye bırakır. 5 hediyede kızağıyla uçup gider. Hediyelere tıklayıp sayıyı 2'ye indirince geri gelir.
+### Hazır Kurulum Dosyası (Önerilen)
 
-## Ayarlar
+1. [SnowyTaskbar v1.0.0 Release](https://github.com/llbberat/SnowyTaskbar/releases/tag/v1.0.0) sayfasından `SnowyTaskbar_Setup.exe` dosyasını indir.
+2. Kurulum sihirbazını çalıştır.
 
-Sistem tepsisindeki (saatin yanındaki) kardan adam simgesine sağ tıklayın. Buradan karı, ağacı, kartopu savaşını, buz temasını, ren geyiğini ve açılışta başlatmayı yönetebilir, **Çıkış** ile programı kapatabilirsiniz.
+### Kaynak Koddan Çalıştırma
 
-## Bilinen durumlar
-
-- Başlat menüsü veya arama açıkken buz teması ve köşedeki geyik geçici olarak kaybolabilir.
-- Windows Gezgini yeniden başlarsa programı kapatıp açın.
-- Görev çubuğunun ekranın altında olduğu varsayılır.
-- Kurulum dosyası imzasız olduğu için Windows SmartScreen uyarı gösterebilir.
-
-## Kaldırma
-
-**Ayarlar → Uygulamalar → Yüklü uygulamalar → Kardan Adam → Kaldır**
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python kardan.py
